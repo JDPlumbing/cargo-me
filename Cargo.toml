@@ -1,0 +1,17 @@
+[package]
+name = "cargo-me"
+version = "0.1.0"
+edition = "2021"
+description = "Manage your Rust profile for Cargo scaffolding (name, email, license, etc.)"
+license = "MIT"
+repository = "https://github.com/JDPlumbing/cargo-me"
+documentation = "https://docs.rs/cargo-me"
+readme = "README.md"
+keywords = ["cargo", "cli", "profile", "scaffold"]
+categories = ["development-tools", "command-line-utilities"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+dirs = "5"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
